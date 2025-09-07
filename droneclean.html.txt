@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drone Clean Ontario - Revolutionizing Building Cleaning with Drones</title>
+    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://www.youtube.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <script src="https://cdn.tailwindcss.com" defer></script>
+    <style>
+        .hero-video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+        .gradient-overlay {
+            background: linear-gradient(to right, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.3));
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .gallery-item {
+            transition: all 0.3s ease;
+        }
+        .gallery-item:hover {
+            transform: scale(1.03);
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #3b82f6;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover:after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="#" class="flex-shrink-0 flex items-center">
+                        <img src="https://dronecleancanada.com/images/gallery/drone_logo_transparent_sharpened.png" alt="Drone Clean Ontario Logo" class="h-12">
+                        <span class="ml-2 text-xl font-bold text-[#40E0D0]">Drone Clean Ontario</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="nav-link text-gray-700 hover:text-[#00CED1] px-3 py-2 text-sm font-medium">Solutions</a>
+                    <a href="#what-we-do" class="nav-link text-gray-700 hover:text-[#00CED1] px-3 py-2 text-sm font-medium">Who It's For</a>
+                    <a href="#gallery" class="nav-link text-gray-700 hover:text-[#00CED1] px-3 py-2 text-sm font-medium">Gallery</a>
+                    <a href="#features" class="nav-link text-gray-700 hover:text-[#00CED1] px-3 py-2 text-sm font-medium">Why Us</a>
+                    <a href="#contact" class="bg-[#00CED1] hover:bg-[#00B6B9] text-white px-4 py-2 rounded-md text-sm font-medium transition duration-300">Get Quote</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-blue-600 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500" aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-button">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg">
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#00CED1] hover:bg-gray-50">Solutions</a>
+                <a href="#what-we-do" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#00CED1] hover:bg-gray-50">Who It's For</a>
+                <a href="#gallery" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#00CED1] hover:bg-gray-50">Gallery</a>
+                <a href="#features" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#00CED1] hover:bg-gray-50">Why Us</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-white bg-[#00CED1] hover:bg-[#00B6B9]">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center">
+        <div class="absolute inset-0 overflow-hidden">
+       <div id="player" class="w-full h-full aspect-video" loading="lazy"></div>
+
+            <div class="absolute inset-0 gradient-overlay"></div>
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10 text-white">
+            <div class="max-w-2xl">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">Safer and Faster Cleaning at Height!</h1>
+                <p class="text-xl md:text-2xl mb-8">Revolutionizing Window and Facade Cleaning with Drone Technology</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#services" class="bg-[#00CED1] hover:bg-[#00B6B9] text-white px-6 py-3 rounded-md font-medium transition duration-">Learn More</a>
+                    <a href="#contact" class="bg-transparent hover:bg-white hover:text-[#00CED1] text-white border-2 border-white px-6 py-3 rounded-md font-medium transition duration-300">Request a Free Quote</a>
+                    <a href="#gallery" class="flex items-center text-white hover:text-blue-300 font-medium transition duration-300">
+                        See Projects <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">What Solutions We Offer</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Professional drone-based cleaning solutions!</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Windows Card -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden service-card transition duration-300">
+                    <div class="h-48 bg-blue-100 flex items-center justify-center">
+                        <i class="fas fa-window-maximize text-6xl text-[#00CED1]"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Windows</h3>
+                        <p class="text-gray-600 mb-4">Advanced drone technology delivers crystal-clear results for windows of any height.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                <span>High-rise accessible</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                <span>Streak-free results</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                <span>Minimal disruption</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Facade Card -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden service-card transition duration-300">
+                    <div class="h-48 bg-blue-100 flex items-center justify-center">
+                        <i class="fas fa-building text-6xl text-[#00CED1]"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Facade</h3>
+                        <p class="text-gray-600 mb-4">Comprehensive facade cleaning using state-of-the-art drone equipment.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                <span>All surface types</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                <span>Detailed cleaning</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                <span>Weather resistant</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Rooftops Card -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden service-card transition duration-300">
+                    <div class="h-48 bg-blue-100 flex items-center justify-center">
+                        <i class="fas fa-home text-6xl text-[#00CED1]"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Rooftops</h3>
+                        <p class="text-gray-600 mb-4">Complete rooftop maintenance and cleaning services.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                <span>Full coverage</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                <span>Preventive care</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                <span>Debris removal</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Signage Card -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden service-card transition duration-300">
+                    <div class="h-48 bg-blue-100 flex items-center justify-center">
+                        <i class="fas fa-sign text-6xl text-[#00CED1]"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Signage</h3>
+                        <p class="text-gray-600 mb-4">Keep your building signage clean and visible with our specialized service.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                <span>LED sign cleaning</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                <span>Height accessible</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                <span>Gentle cleaning</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who It's For Section -->
+    <section id="what-we-do" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Who It's For</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Specialized cleaning solutions for every type of building</p>
+            </div>
+            
+            <div class="mb-16">
+                <h3 class="text-2xl font-bold text-gray-900 mb-8 text-center">Commercial Services</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Apartment Buildings -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-1.2.1&auto=format&fit=crop&w=2850&q=80" alt="Apartment Buildings" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">Apartment Buildings</h4>
+                            <p class="text-gray-600">Keep your residential complex spotless with our efficient drone cleaning services.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Office Buildings -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-1.2.1&auto=format&fit=crop&w=2850&q=80" alt="Office Buildings" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">Office Buildings</h4>
+                            <p class="text-gray-600">Professional cleaning solutions for corporate environments.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Universities -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                        <img src="https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-1.2.1&auto=format&fit=crop&w=2850&q=80" alt="Universities" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">Universities</h4>
+                            <p class="text-gray-600">Specialized cleaning services for educational institutions.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Industrial Buildings -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                        <img src="https://images.pexels.com/photos/8782657/pexels-photo-8782657.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Industrial Buildings" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">Industrial Buildings</h4>
+                            <p class="text-gray-600">Heavy-duty cleaning solutions for industrial facilities.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Government Buildings -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                        <img src="https://images.pexels.com/photos/1000738/pexels-photo-1000738.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Government Buildings" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">Government Buildings</h4>
+                            <p class="text-gray-600">Reliable and secure cleaning services for government facilities.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Religious and Utility Buildings -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                        <img src="https://images.pexels.com/photos/11186206/pexels-photo-11186206.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Religious and Utility Buildings" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">Religious and Utility Buildings</h4>
+                            <p class="text-gray-600">Dependable cleaning services for religious and utility buildings.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-10">
+                    <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-medium transition duration-300">Contact Us</a>
+                </div>
+            </div>
+            
+            <div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-8 text-center">Residential Services</h3>
+                <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- Solar Panels -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                        <img src="https://images.pexels.com/photos/17965455/pexels-photo-17965455/free-photo-of-close-up-of-solar-panels-on-a-roof-of-a-house.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Solar Panels" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">Solar Panels</h4>
+                            <p class="text-gray-600">Maximize your solar panel efficiency with our specialized drone cleaning service.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- External Windows -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-1.2.1&auto=format&fit=crop&w=2850&q=80" alt="External Windows" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">External Windows</h4>
+                            <p class="text-gray-600">Crystal-clear windows for your home with our safe and efficient drone cleaning technology.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-10">
+                    <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-medium transition duration-300">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Cleaning Drone Technology</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">State-of-the-art drone system engineered for superior commercial cleaning</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Drone In Action</h3>
+                    <p class="text-gray-600 mb-8">See our cleaning drone at work on real projects</p>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="https://gosimple-media.lon1.cdn.digitaloceanspaces.com/dronecleancanada-media/dronecleancanada-images/our-drone-lucidimages/Sherpa%20Drone%20Asheville.jpg" alt="Sherpa Drone in Asheville" class="rounded-lg gallery-item">
+                        <img src="https://gosimple-media.lon1.cdn.digitaloceanspaces.com/dronecleancanada-media/dronecleancanada-images/our-drone-lucidimages/005_uncc_watermarked.jpg" alt="Building Cleaning Operation" class="rounded-lg gallery-item">
+                        <img src="https://gosimple-media.lon1.cdn.digitaloceanspaces.com/dronecleancanada-media/dronecleancanada-images/our-drone-lucidimages/004_uncc_watermarked.jpg" alt="Drone Building Cleaning" class="rounded-lg gallery-item">
+                        <img src="https://gosimple-media.lon1.cdn.digitaloceanspaces.com/dronecleancanada-media/dronecleancanada-images/our-drone-lucidimages/003_uncc_watermarked.jpg" alt="Commercial Building Cleaning" class="rounded-lg gallery-item">
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Cutting-Edge Features of Our Drone Cleaning System</h3>
+                    <p class="text-gray-600 mb-8">Our advanced drone cleaning system is engineered to elevate commercial window and building cleaning, providing unmatched convenience, quality, and safety.</p>
+                    
+                    <div class="mb-8">
+                        <h4 class="text-xl font-bold text-gray-900 mb-4">Key Features</h4>
+                        <ul class="grid grid-cols-2 gap-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                <span>Premium materials</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                <span>Adjustable cleaning pressure</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                <span>Touchless, pure water technology</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                <span>Exceptional reach up to 500 feet</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                <span>High-definition 1080p camera</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                <span>Comprehensive safety features</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-4">Benefits vs. Traditional Methods</h4>
+                        <div class="bg-blue-50 p-6 rounded-lg">
+                            <ul class="space-y-3">
+                                <li class="flex items-start">
+                                    <i class="fas fa-shield-alt text-blue-500 mt-1 mr-3"></i>
+                                    <span>Enhanced safety by eliminating manual cleaning risks</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-bolt text-blue-500 mt-1 mr-3"></i>
+                                    <span>Improved efficiency & productivity</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-leaf text-blue-500 mt-1 mr-3"></i>
+                                    <span>Surface protection through touchless cleaning</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-dollar-sign text-blue-500 mt-1 mr-3"></i>
+                                    <span>Significant cost savings on equipment and labor</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Gallery</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Safer and faster cleaning at height!</p>
+                
+                <div class="flex justify-center space-x-4 mt-6">
+                    <button class="px-4 py-2 bg-blue-600 text-white rounded-md">Images</button>
+                    <button class="px-4 py-2 bg-gray-200 text-gray-700 rounded-md hover:bg-gray-300">Videos</button>
+                </div>
+                
+                <div class="flex justify-center space-x-4 mt-6 overflow-x-auto py-4">
+                    <button class="px-4 py-2 bg-blue-600 text-white rounded-md whitespace-nowrap">commercial</button>
+                    <button class="px-4 py-2 bg-gray-200 text-gray-700 rounded-md hover:bg-gray-300 whitespace-nowrap">drone</button>
+                    <button class="px-4 py-2 bg-gray-200 text-gray-700 rounded-md hover:bg-gray-300 whitespace-nowrap">hotels</button>
+                    <button class="px-4 py-2 bg-gray-200 text-gray-700 rounded-md hover:bg-gray-300 whitespace-nowrap">industrial</button>
+                    <button class="px-4 py-2 bg-gray-200 text-gray-700 rounded-md hover:bg-gray-300 whitespace-nowrap">residential</button>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-md overflow-hidden gallery-item">
+                    <img src="https://gosimple-media.lon1.cdn.digitaloceanspaces.com/dronecleancanada-media/dronecleancanada-images/our-drone-lucidimages/001_uncc_watermarked.jpg" alt="High-Rise Window Cleaning" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">High-Rise Window Cleaning</h3>
+                        <p class="text-gray-600">Professional window cleaning services for commercial buildings</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md overflow-hidden gallery-item">
+                    <img src="https://gosimple-media.lon1.cdn.digitaloceanspaces.com/dronecleancanada-media/dronecleancanada-images/our-drone-lucidimages/002_uncc_watermarked.jpg" alt="Office Complex Cleaning" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Office Complex Cleaning</h3>
+                        <p class="text-gray-600">Modern glass office complex maintenance with drone technology</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md overflow-hidden gallery-item">
+                    <img src="https://gosimple-media.lon1.cdn.digitaloceanspaces.com/dronecleancanada-media/dronecleancanada-images/our-drone-lucidimages/003_uncc_watermarked.jpg" alt="Commercial Building Cleaning" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Commercial Building Cleaning</h3>
+                        <p class="text-gray-600">High-rise office building facade cleaning in downtown Calgary</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md overflow-hidden gallery-item">
+                    <img src="https://gosimple-media.lon1.cdn.digitaloceanspaces.com/dronecleancanada-media/dronecleancanada-images/our-drone-lucidimages/004_uncc_watermarked.jpg" alt="Drone Building Cleaning" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Drone Building Cleaning</h3>
+                        <p class="text-gray-600">Our drone performing a cleaning operation on a multi-story building</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md overflow-hidden gallery-item">
+                    <img src="https://gosimple-media.lon1.cdn.digitaloceanspaces.com/dronecleancanada-media/dronecleancanada-images/our-drone-lucidimages/005_uncc_watermarked.jpg" alt="Building Cleaning Operation" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Building Cleaning Operation</h3>
+                        <p class="text-gray-600">Professional drone cleaning operation on a large building</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md overflow-hidden gallery-item">
+                    <img src="https://gosimple-media.lon1.cdn.digitaloceanspaces.com/dronecleancanada-media/dronecleancanada-images/our-drone-lucidimages/Sherpa%20Drone%20Asheville.jpg" alt="Sherpa Drone in Asheville" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Sherpa Drone in Asheville</h3>
+                        <p class="text-gray-600">Our specialized cleaning drone in action</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="features" class="py-20 bg-blue-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Why Choose Us?</h2>
+                <p class="text-xl max-w-3xl mx-auto">Experience the advantages of cutting-edge drone technology combined with exceptional service</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white bg-opacity-10 p-6 rounded-xl backdrop-filter backdrop-blur-sm">
+                    <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-shield-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Safety First</h3>
+                    <p class="text-blue-100">Fully certified drone pilots and strict adherence to Transport Canada regulations ensure maximum safety for every operation.</p>
+                </div>
+                
+                <div class="bg-white bg-opacity-10 p-6 rounded-xl backdrop-filter backdrop-blur-sm">
+                    <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-leaf text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Eco-Friendly</h3>
+                    <p class="text-blue-100">Environmentally conscious cleaning solutions and reduced resource consumption support your sustainability goals.</p>
+                </div>
+                
+                <div class="bg-white bg-opacity-10 p-6 rounded-xl backdrop-filter backdrop-blur-sm">
+                    <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-bolt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Highly Efficient</h3>
+                    <p class="text-blue-100">Complete cleaning tasks in a fraction of the time compared to traditional methods, minimizing disruption to your operations.</p>
+                </div>
+                
+                <div class="bg-white bg-opacity-10 p-6 rounded-xl backdrop-filter backdrop-blur-sm">
+                    <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-dollar-sign text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Cost-Effective</h3>
+                    <p class="text-blue-100">Reduce operational costs with our innovative drone technology, eliminating the need for expensive equipment rentals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Get in Touch</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Ready to revolutionize your building maintenance? Contact us today to learn more about our services or to request a free quote.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <div class="mb-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Phone</h3>
+                        <a href="tel:+18254252033" class="text-blue-600 hover:text-blue-800 text-xl flex items-center">
+                            <i class="fas fa-phone-alt mr-3"></i> +1 (825) 425-2033
+                        </a>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Email</h3>
+                        <a href="mailto:info@dronecleancanada.com" class="text-blue-600 hover:text-blue-800 text-xl flex items-center">
+                            <i class="fas fa-envelope mr-3"></i> info@dronecleancanada.com
+                        </a>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Our Location</h3>
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <div class="h-64 bg-gray-200 rounded-lg mb-4 flex items-center justify-center">
+                                <i class="fas fa-map-marker-alt text-4xl text-blue-600"></i>
+                            </div>
+                            <p class="text-gray-600">Serving all of Canada with our innovative drone cleaning solutions</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="bg-white p-8 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Request a Quote</h3>
+                        <p class="text-gray-600 mb-6">Fields marked with * are required</p>
+                        
+                        <form>
+                            <div class="mb-4">
+                                <label for="name" class="block text-gray-700 font-medium mb-2">Name *</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label for="email" class="block text-gray-700 font-medium mb-2">Email *</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label for="phone" class="block text-gray-700 font-medium mb-2">Phone</label>
+                                <input type="tel" id="phone" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label for="company" class="block text-gray-700 font-medium mb-2">Company</label>
+                                <input type="text" id="company" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label for="address" class="block text-gray-700 font-medium mb-2">Address *</label>
+                                <input type="text" id="address" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <label for="message" class="block text-gray-700 font-medium mb-2">Message *</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-medium transition duration-300">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <a href="#" class="flex items-center mb-6">
+                        <img src="https://dronecleancanada.com/images/gallery/drone_logo_transparent_sharpened.png" alt="Drone Clean Ontario Logo" class="h-10">
+                        <span class="ml-2 text-xl font-bold text-[#40E0D0]">Drone Clean Ontario</span>
+                    </a>
+                    <p class="text-gray-400">Ontario's Premier Drone Cleaning Service</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition duration-300">Solutions</a></li>
+                        <li><a href="#what-we-do" class="text-gray-400 hover:text-white transition duration-300">Who It's For</a></li>
+                        <li><a href="#gallery" class="text-gray-400 hover:text-white transition duration-300">Gallery</a></li>
+                        <li><a href="#features" class="text-gray-400 hover:text-white transition duration-300">Why Us</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Window Cleaning</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Facade Cleaning</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Rooftop Cleaning</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Signage Cleaning</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Solar Panel Cleaning</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Connect With Us</h3>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-400 transition duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-pink-600 transition duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-700 transition duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                    <p class="text-gray-400">Subscribe to our newsletter</p>
+                    <div class="mt-2 flex">
+                        <input type="email" placeholder="Your email" class="px-4 py-2 bg-gray-800 text-white rounded-l-md focus:outline-none focus:ring-1 focus:ring-blue-500 w-full">
+                        <button class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-r-md">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">© 2023 Drone Clean Ontario. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition duration-300">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition duration-300">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition duration-300">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script defer>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                menu.classList.add('block');
+            } else {
+                menu.classList.remove('block');
+                menu.classList.add('hidden');
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.remove('block');
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+    <script>
+      var tag = document.createElement('script');
+      tag.src = "https://www.youtube.com/iframe_api";
+      var firstScriptTag = document.getElementsByTagName('script')[0];
+      firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
+      var player;
+      var startTime = 93;
+      var endTime = 101;
+      var checkInterval;
+
+      function onYouTubeIframeAPIReady() {
+        player = new YT.Player('player', {
+          height: '100%',
+          width: '100%',
+          videoId: '0UR0EGvQxDE',
+          playerVars: {
+            autoplay: 1,
+            controls: 0,
+            disablekb: 1,
+            modestbranding: 1,
+            rel: 0,
+            fs: 0,
+            showinfo: 0,
+            playsinline: 1,
+            start: startTime
+          },
+          events: {
+            onReady: function (event) {
+              event.target.mute();
+              event.target.seekTo(startTime);
+              event.target.playVideo();
+            },
+            onStateChange: function (event) {
+              if (event.data == YT.PlayerState.PLAYING) {
+                clearInterval(checkInterval);
+                checkInterval = setInterval(function () {
+                  const time = player.getCurrentTime();
+                  if (time >= endTime - 0.25) {
+                    player.seekTo(startTime, true);
+                  }
+                }, 200);
+              }
+            }
+          }
+        });
+      }
+    </script>
+</body>
+</html>
